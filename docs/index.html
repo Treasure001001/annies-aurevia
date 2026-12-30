@@ -1,0 +1,601 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#302019">
+
+    <title>Annie's Aurevia | Fragrances & More</title>
+    <meta name="description" content="Discover fragrances, body mists and everyday fragrance essentials at Annie's Aurevia.">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <header class="site-header">
+
+        <div class="header-main">
+
+            <a href="#" class="brand">
+                <span class="brand-name">ANNIE'S</span>
+                <span class="brand-subtitle">AUREVIA</span>
+            </a>
+
+            <form class="search-bar" id="search-form">
+                <input
+                    type="search"
+                    id="site-search"
+                    placeholder="Search perfumes, brands and more..."
+                    aria-label="Search products"
+                >
+                <button type="submit" aria-label="Search">
+                    Search
+                </button>
+            </form>
+
+            <div class="header-actions">
+
+                <button class="header-action" type="button" aria-label="Wishlist">
+                    <span class="action-icon">♡</span>
+                    <span>Wishlist</span>
+                </button>
+
+                <button class="header-action cart-action" type="button" aria-label="Shopping cart">
+                    <span class="action-icon">♧</span>
+                    <span>Cart</span>
+                    <span class="cart-count">0</span>
+                </button>
+
+            </div>
+
+        </div>
+
+        <nav class="category-nav" aria-label="Main navigation">
+    <a href="#" class="active">Home</a>
+    <a href="#shop" data-nav-filter="all">All Products</a>
+    <a href="#shop" data-nav-filter="perfumes">Perfumes</a>
+    <a href="#shop" data-nav-filter="body-mists">Body Mists & Sprays</a>
+    <a href="#shop" data-nav-filter="deodorants">Deodorants</a>
+    <a href="#about">About Us</a>
+    <a href="#contact">Contact Us</a>
+</nav>
+
+    </header>
+
+    <main>
+        
+<section class="hero-slider" id="home">
+
+    <div class="hero-slides">
+
+        <!-- SLIDE 1 -->
+        <article class="hero-slide active">
+            <div class="hero-background hero-bg-one"></div>
+
+            <div class="hero-overlay"></div>
+
+            <div class="hero-content">
+                <span class="hero-label">ANNIE'S AUREVIA</span>
+
+                <h1>Find your signature scent.</h1>
+
+                <p>
+                    Discover fragrances that make every
+                    impression unforgettable.
+                </p>
+
+                <a href="#shop" class="hero-button">
+                    Explore Collection
+                    <!-- <span>→</span> -->
+                </a>
+            </div>
+        </article>
+
+        <!-- SLIDE 2 -->
+        <article class="hero-slide">
+            <div class="hero-background hero-bg-two"></div>
+
+            <div class="hero-overlay"></div>
+
+            <div class="hero-content">
+                <span class="hero-label">YOUR SCENT, YOUR STYLE</span>
+
+                <h1>Everyday scents. Extraordinary presence.</h1>
+
+                <p>
+                    Explore perfumes and body mists
+                    for every mood and occasion.
+                </p>
+
+                <a href="#shop" class="hero-button">
+                    Shop Fragrances
+                    <!-- <span>→</span> -->
+                </a>
+            </div>
+        </article>
+
+        <!-- SLIDE 3 -->
+        <article class="hero-slide">
+            <div class="hero-background hero-bg-three"></div>
+
+            <div class="hero-overlay"></div>
+
+            <div class="hero-content">
+                <span class="hero-label">DISCOVER SOMETHING NEW</span>
+
+                <h1>There's a fragrance waiting for you.</h1>
+
+                <p>
+                    Find your next favourite from
+                    our fragrance collection.
+                </p>
+
+                <a href="#shop" class="hero-button">
+                    Discover More
+                    <!-- <span>→</span> -->
+                </a>
+            </div>
+        </article>
+
+    </div>
+
+    <!-- SLIDER CONTROLS -->
+    <button class="slider-arrow slider-prev" aria-label="Previous slide">
+        &#10094;
+    </button>
+
+    <button class="slider-arrow slider-next" aria-label="Next slide">
+        &#10095;
+    </button>
+
+    <div class="slider-indicators">
+        <button class="slider-dot active" aria-label="Go to slide 1"></button>
+        <button class="slider-dot" aria-label="Go to slide 2"></button>
+        <button class="slider-dot" aria-label="Go to slide 3"></button>
+    </div>
+
+</section>
+
+
+<!-- PRODUCT CATALOGUE -->
+
+<section class="shop-section" id="shop">
+
+    <div class="shop-heading">
+        <div>
+            <span class="section-eyebrow">OUR COLLECTION</span>
+            <h2>Find your fragrance</h2>
+            <p>Explore our collection of fragrances and everyday essentials.</p>
+        </div>
+    </div>
+
+    <div class="category-filters">
+        <button class="filter-button active" data-filter="all">All</button>
+        <button class="filter-button" data-filter="perfumes">Perfumes</button>
+        <button class="filter-button" data-filter="body-mists">Body Mists & Sprays</button>
+        <button class="filter-button" data-filter="deodorants">Deodorants</button>
+    </div>
+
+    <div class="product-grid" id="product-grid">
+        <!-- Products generated using JavaScript -->
+    </div>
+
+</section>
+
+<!-- PRODUCT DETAILS POPUP -->
+
+<div class="product-modal" id="product-modal">
+
+    <div class="modal-content">
+
+        <button class="modal-close" id="modal-close">&times;</button>
+
+        <div class="modal-image" id="modal-image"></div>
+
+        <div class="modal-details">
+            <span class="section-eyebrow">ANNIE'S AUREVIA</span>
+
+            <h2 id="modal-name"></h2>
+
+            <p id="modal-size"></p>
+
+            <p class="modal-price" id="modal-price"></p>
+
+            <button class="add-to-cart-button" id="add-to-cart">
+                Add to Cart
+            </button>
+        </div>
+
+    </div>
+
+</div>
+
+<!-- ABOUT US SECTION -->
+<section class="about-section" id="about">
+
+    <div class="about-content">
+
+        <div class="about-heading">
+            <span class="section-eyebrow">GET TO KNOW US</span>
+            <h2>About Annie's Aurevia</h2>
+        </div>
+
+        <div class="about-description">
+            <p>
+                At Annie's Aurevia, we believe smelling good shouldn't
+                have to cost a fortune. That's why we offer a range of
+                perfumes, body mists, sprays and everyday fragrance
+                essentials at prices that are easy on your pocket.
+            </p>
+
+            <p>
+                Whether you're looking for an everyday scent, something
+                for a special occasion, or simply want to try something
+                new, we make it easier to find fragrances you'll love
+                without stretching your budget.
+            </p>
+        </div>
+
+    </div>
+
+    <div class="about-highlights">
+
+        <div class="about-highlight">
+            <!-- <span>01</span> -->
+            <h3>Affordable Prices</h3>
+            <p>Fragrance options that respect your budget.</p>
+        </div>
+
+        <div class="about-highlight">
+            <!-- <span>02</span> -->
+            <h3>Variety of Choices</h3>
+            <p>Different fragrances and everyday essentials to explore.</p>
+        </div>
+
+        <div class="about-highlight">
+            <!-- <span>03</span> -->
+            <h3>For Every Occasion</h3>
+            <p>Find something for your everyday routine or special moments.</p>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- CONTACT US SECTION -->
+<section class="contact-section" id="contact">
+
+    <div class="contact-heading">
+        <span class="section-eyebrow">WE'RE HERE TO HELP</span>
+        <h2>Get in Touch</h2>
+        <p>
+            Have a question about a fragrance, an order or anything else?
+            Send us a message. We'd love to hear from you.
+        </p>
+    </div>
+
+    <div class="contact-content">
+
+        <!-- Contact Information -->
+        <div class="contact-information">
+
+            <div class="contact-card">
+                <span class="contact-icon">✉</span>
+                <div>
+                    <h3>Send Us a Message</h3>
+                    <p>Have an enquiry? Reach out to us on WhatsApp.</p>
+                    <a
+                        href="https://wa.me/2348102560213"
+                        id="whatsapp-contact"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                    >
+                        Chat on WhatsApp 
+                    </a>
+                </div>
+            </div>
+
+            <div class="contact-card">
+                <span class="contact-icon">♡</span>
+                <div>
+                    <h3>Customer Support</h3>
+                    <p>
+                        We're happy to help with product enquiries,
+                        orders and payment questions.
+                    </p>
+                </div>
+            </div>
+
+        </div>
+
+        <!-- Contact Form -->
+        <form class="contact-form" id="contact-form">
+
+            <h3>Send an Enquiry</h3>
+
+            <div class="form-group">
+                <label for="contact-name">Your Name</label>
+                <input
+                    type="text"
+                    id="contact-name"
+                    placeholder="Enter your name"
+                    required
+                >
+            </div>
+
+            <div class="form-group">
+                <label for="contact-email">Email Address</label>
+                <input
+                    type="email"
+                    id="contact-email"
+                    placeholder="Enter your email address"
+                >
+            </div>
+
+            <div class="form-group">
+                <label for="contact-message">Your Message</label>
+                <textarea
+                    id="contact-message"
+                    rows="5"
+                    placeholder="How can we help you?"
+                    required
+                ></textarea>
+            </div>
+
+            <button type="submit" class="contact-submit">
+                Send Message
+            </button>
+
+        </form>
+
+    </div>
+
+</section>
+    </main>
+
+<!-- SHOPPING CART DRAWER -->
+
+<div class="cart-overlay" id="cart-overlay"></div>
+
+<aside class="cart-drawer" id="cart-drawer">
+
+    <div class="cart-header">
+        <div>
+            <span class="section-eyebrow">YOUR SELECTION</span>
+            <h2>Shopping Cart</h2>
+        </div>
+
+        <button class="cart-close" id="cart-close">&times;</button>
+    </div>
+
+    <div class="cart-items" id="cart-items">
+        <!-- Cart items generated by JavaScript -->
+    </div>
+
+    <div class="cart-footer">
+
+        <div class="cart-total">
+            <span>Subtotal</span>
+            <strong id="cart-total">₦0</strong>
+        </div>
+
+        <p class="cart-note">
+            Delivery charges, if applicable, will be confirmed at checkout.
+        </p>
+
+        <button class="checkout-button" id="checkout-button">
+            Proceed to Checkout
+        </button>
+
+        <button class="continue-shopping" id="continue-shopping">
+            Continue Shopping
+        </button>
+
+    </div>
+
+</aside>
+ <!-- CHECKOUT MODAL -->
+<div class="checkout-overlay" id="checkout-overlay">
+
+    <section class="checkout-modal" role="dialog" aria-modal="true" aria-labelledby="checkout-title">
+
+        <div class="checkout-header">
+            <div>
+                <span class="section-eyebrow">ALMOST THERE</span>
+                <h2 id="checkout-title">Complete Your Order</h2>
+                <p>Enter your details and review your selection.</p>
+            </div>
+
+            <button type="button" class="checkout-close" id="checkout-close">&times;</button>
+        </div>
+
+        <div class="checkout-content">
+
+            <!-- CUSTOMER DETAILS -->
+            <form class="checkout-form" id="checkout-form">
+
+                <h3>Your Details</h3>
+
+                <div class="form-group">
+                    <label for="customer-name">Full Name</label>
+                    <input
+                        type="text"
+                        id="customer-name"
+                        placeholder="Enter your full name"
+                        required
+                    >
+                </div>
+
+                <div class="form-group">
+                    <label for="customer-phone">Phone Number</label>
+                    <input
+                        type="tel"
+                        id="customer-phone"
+                        placeholder="Enter your phone number"
+                        required
+                    >
+                </div>
+
+                <div class="form-group">
+                    <label for="customer-email">Email Address</label>
+                    <input
+                        type="email"
+                        id="customer-email"
+                        placeholder="Enter your email address"
+                    >
+                </div>
+
+                <div class="form-group">
+                    <label for="delivery-address">Delivery Address</label>
+                    <textarea
+                        id="delivery-address"
+                        rows="3"
+                        placeholder="Enter your complete delivery address"
+                        required
+                    ></textarea>
+                </div>
+
+                <div class="form-group">
+                    <label for="delivery-location">City / Area</label>
+                    <input
+                        type="text"
+                        id="delivery-location"
+                        placeholder="E.g. Awka, Anambra"
+                        required
+                    >
+                </div>
+
+                <div class="form-group">
+                    <label for="order-note">Additional Instructions (Optional)</label>
+                    <textarea
+                        id="order-note"
+                        rows="2"
+                        placeholder="Any special delivery instructions?"
+                    ></textarea>
+                </div>
+
+                <button type="submit" class="checkout-submit">
+                    Send Order to WhatsApp
+                </button>
+
+                <p class="checkout-small-note">
+                    Your order will be sent to our WhatsApp for confirmation.
+                </p>
+
+            </form>
+
+            <!-- ORDER SUMMARY AND PAYMENT -->
+            <div class="checkout-summary">
+
+                <div class="checkout-order-card">
+                    <h3>Your Order</h3>
+
+                    <div id="checkout-order-items"></div>
+
+                    <div class="checkout-subtotal">
+                        <span>Product Subtotal</span>
+                        <strong id="checkout-subtotal">₦0</strong>
+                    </div>
+
+                    <p class="delivery-reminder">
+                        Delivery charges are calculated separately and will be confirmed before payment.
+                    </p>
+                </div>
+
+                <div class="checkout-payment-card">
+                    <h3>Bank Transfer</h3>
+
+                    <p class="payment-instruction">
+                        After we confirm your order and delivery fee, you can make payment using the account details below.
+                    </p>
+
+                    <div class="bank-detail">
+                        <span>Bank Name</span>
+                        <strong>YOUR BANK NAME</strong>
+                    </div>
+
+                    <div class="bank-detail">
+                        <span>Account Name</span>
+                        <strong>YOUR ACCOUNT NAME</strong>
+                    </div>
+
+                    <div class="bank-detail">
+                        <span>Account Number</span>
+                        <strong>0000000000</strong>
+                    </div>
+
+                    <p class="payment-warning">
+                        Please wait for confirmation of your final order total before making a transfer. Your payment will be verified manually.
+                    </p>
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+</div>
+
+
+
+    <!-- FOOTER -->
+<footer class="site-footer" id="footer">
+
+    <div class="footer-content">
+
+        <!-- Brand -->
+        <div class="footer-brand">
+            <h2>Annie's <span>Aurevia</span></h2>
+
+            <p>
+                Discover fragrances and everyday essentials
+                chosen to complement your style.
+            </p>
+        </div>
+
+        <!-- Quick Links -->
+        <div class="footer-column">
+            <h3>Quick Links</h3>
+
+            <a href="#">Home</a>
+            <a href="#shop">All Products</a>
+            <a href="#about">About Us</a>
+            <a href="#contact">Contact Us</a>
+        </div>
+
+        <!-- Shop Categories -->
+        <div class="footer-column">
+            <h3>Shop</h3>
+
+            <a href="#shop" data-nav-filter="perfumes">Perfumes</a>
+            <a href="#shop" data-nav-filter="body-mists">Body Mists & Sprays</a>
+            <a href="#shop" data-nav-filter="deodorants">Deodorants</a>
+        </div>
+
+        <!-- Customer Support -->
+        <div class="footer-column">
+            <h3>Customer Support</h3>
+
+            <a href="#contact">Contact & Enquiries</a>
+            <a href="#contact">Orders & Delivery</a>
+            <a href="#contact">Payment Information</a>
+        </div>
+
+    </div>
+
+    <div class="footer-bottom">
+        <p>&copy; 2026 Annie's Aurevia. All rights reserved.</p>
+        <p>Made for your everyday elegance.</p>
+    </div>
+
+</footer>
+</body>
+</html>
